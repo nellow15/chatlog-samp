@@ -1,4 +1,4 @@
-# ChatLog Filterscript
+# ChatLog SA-MP
 
 A simple SA-MP filterscript that automatically logs all chat messages sent to each player into individual `.log` files, saved under `scriptfiles/chatlog/`.
 
@@ -7,7 +7,7 @@ A simple SA-MP filterscript that automatically logs all chat messages sent to ea
 ## Requirements
 
 - [YSI](https://github.com/pawn-lang/YSI-Includes) (`y_hooks`)
-- [filemanager](https://github.com/Open-GTO/filemanager)
+- [FileManager](https://github.com/JaTochNietDan/SA-MP-FileManager)
 
 ---
 
